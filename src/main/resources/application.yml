@@ -1,0 +1,32 @@
+server:
+  port: 8082
+
+spring:
+    application:
+      name: ecommerce
+    datasource:
+        driver-class-name: com.mysql.jdbc.Driver
+        url: jdbc:mysql://db-mysql-lon1-18177-do-user-14808579-0.c.db.ondigitalocean.com:25060/myshop
+        username: myshopuser
+        password: AVNS_K_cK_TsWnF0E4xcKXmx
+        hikari:
+            initialization-fail-timeout: 0        
+    sql:
+        int:
+          platform: mysql
+          mode: always
+    jpa:
+        databasePlatform: "org.hibernate.dialect.MySQL8Dialect"
+        generate-ddl: true
+        show-sql: true
+        hibernate:
+            ddl-auto: update
+logging:
+    level:
+        org.hibernate.SQL: DEBUG
+        org.hibernate.type: TRACE
+
+springdoc:
+     api-docs:
+         path: /api-docs
+        
